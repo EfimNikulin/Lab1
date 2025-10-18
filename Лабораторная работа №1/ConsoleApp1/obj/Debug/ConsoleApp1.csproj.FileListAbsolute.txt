@@ -1,0 +1,8 @@
+F:\Лабораторная работа №1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+F:\Лабораторная работа №1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+F:\Лабораторная работа №1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+F:\Лабораторная работа №1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+F:\Лабораторная работа №1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+F:\Лабораторная работа №1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+F:\Лабораторная работа №1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+F:\Лабораторная работа №1\ConsoleApp1\obj\Debug\ConsoleApp1.exe.config
